@@ -1,0 +1,206 @@
+[33m0872095[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mremaining-exercises[m[33m)[m uml exercises
+[33m4d72419[m Merge pull request #3 from FishyWishy23/chapter2
+[33m8848bc0[m[33m ([m[1;31morigin/chapter2[m[33m, [m[1;32mchapter2[m[33m)[m exercises
+[33m026be53[m Merge pull request #2 from FishyWishy23/chapter2
+[33me6dd62e[m Completed Chapter 2 Exercises
+[33md75c0c6[m Merge pull request #1 from FishyWishy23/chapter1
+[33m831e4a3[m[33m ([m[1;31morigin/chapter1[m[33m, [m[1;32mchapter1[m[33m)[m completed chapter 1 exercises
+[33m0f7957e[m Merge pull request #73 from CSC207-UofT/quickstart-revisions
+[33mfe91ddd[m note about JetBrains student form
+[33ma37ac9f[m minor edits to the quickstart guide based on feedback
+[33mc54649e[m Merge pull request #72 from CSC207-UofT/toc
+[33m3814e7a[m removing the terminology file
+[33mf3f6744[m adding toc to each section
+[33m5bdbf38[m Updates to the quickstart guide with additional information about GitHub
+[33m3f2bf14[m Merge pull request #71 from jcal13/term-updates
+[33m022f890[m minor edits
+[33me2a8ec4[m minor edits
+[33m07e8ecc[m revised note about issues
+[33m2f8b4ee[m updating table of contents
+[33md98af7f[m cleaning up the quickstart instructions
+[33m1242471[m renaming course modules
+[33m371eb78[m Merge pull request #19 from guykhazma/updatereadme
+[33m2cb080a[m add intellij instructions
+[33md73aac2[m update readme to require forking the repo
+[33mebf4227[m Merge pull request #18 from guykhazma/8.4improve
+[33m2d74158[m Order refactoring
+[33m4b753fb[m Improve use cases
+[33m3495efa[m Refactor git chapter
+[33m492d3f6[m Merge pull request #17 from guykhazma/chapter13-14exercises
+[33m8238177[m add exercises to chapter 13 and 14
+[33m649be48[m Merge pull request #16 from guykhazma/morexercises
+[33m123b2d1[m fix links, add api exercises, refactor chapter 8, add exercises for chapter 9 and 12
+[33m7b4329b[m Merge pull request #15 from guykhazma/chapter12exercises
+[33m245b2e9[m add exercise to chapter 12
+[33me9fe67c[m Merge pull request #14 from guykhazma/chp7exercises
+[33m395a454[m Merge pull request #13 from guykhazma/chp6exercises
+[33mcbaa0d8[m Merge pull request #12 from guykhazma/addAPIJsonChapter
+[33m4dcfa66[m add exercise to chapter 7
+[33m22e13d6[m add exercise to chapter 7
+[33mce7ab40[m add missing pom line
+[33m58b7fc3[m Add exercise for chapter 6
+[33m2a715c9[m Add developer roles chapter
+[33m14a0bad[m Add a chapter about API and JSON
+[33m1e7c453[m Add exercises to chapter 5
+[33mdb175d5[m Merge pull request #10 from guykhazma/chapter4improve
+[33m041045a[m update exercises README.md
+[33m83b1e27[m add UI exercise
+[33mcbf447b[m Merge pull request #8 from guykhazma/chapter3fix
+[33m599a940[m Merge pull request #9 from guykhazma/chapter4exercises
+[33mce6f397[m add chapter 4 exercises
+[33m27c08cb[m add missing file
+[33m48fb914[m fix chapter 3 diagrams and add an exercise
+[33mb19d34c[m Merge pull request #7 from guykhazma/addumlexampleschapter3
+[33m1565460[m add uml for chapter 3
+[33m9dde7d7[m Merge pull request #6 from guykhazma/classesexcercises
+[33mffca21e[m add exercises for chapter 2
+[33m1c5ed40[m Merge pull request #5 from guykhazma/improvecheckstyle
+[33mae64590[m Use a bundled checkstyle
+[33m1543649[m Merge pull request #4 from guykhazma/addJavaDocCheckStyle
+[33m025fc12[m Add checkstyle and javadoc chapter, reformat existing code
+[33mf24a5c8[m Merge pull request #3 from guykhazma/add_more_examples
+[33m39dfb04[m add more basic java exercises
+[33md3a87eb[m Merge pull request #2 from guykhazma/add_examples
+[33m132deda[m add initial exercises
+[33mc4275c0[m Merge pull request #1 from guykhazma/refactor_maven
+[33m0bb6da1[m fix maven link
+[33m4716ed5[m update QUICKSTART.md
+[33m036082a[m update QUICKSTART.md
+[33m3231ee0[m update README.md
+[33mbe76134[m add hello world example QUICKSTART.md
+[33mab4e886[m migrate to maven
+[33mf2c3a62[m Merge pull request #66 from CSC207-UofT/postal-code
+[33ma7f1565[m fixed postal code regex
+[33mf93e528[m Merge pull request #65 from CSC207-UofT/regex
+[33m120f048[m Merge pull request #64 from CSC207-UofT/regex
+[33m8aedf65[m fixing issue with first example repetition
+[33ma1beef4[m cleaning up inconsistent use of quotation marks around strings
+[33m594cc21[m adding the regex section to the table of contents for module 5
+[33m3034def[m adding the regex reading and sample code
+[33m48c9e74[m Merge pull request #63 from CSC207-UofT/design-patterns
+[33mf0966f4[m fixing minor typos; no change to the core content covered
+[33m44b961c[m Merge pull request #62 from CSC207-UofT/design-patterns
+[33m41f89b5[m added pointer to the sample code
+[33m5459580[m adding sample code for the design patterns
+[33mdee233e[m reworked the factory method and abstract method part to better align with definitions
+[33m65be70a[m added intro blurb to refactoring chapter / added ch13 to the toc
+[33m2a565b9[m minor formatting edits to the refactoring chapter
+[33m6d42988[m updated the observer diagram
+[33m91218ca[m Updated to remove duplicate entry
+[33mf725fc8[m Fussed with wording
+[33mac4b33c[m complete draft of design patterns chapter
+[33m25f116f[m Merge pull request #61 from CSC207-UofT/module_three_readings
+[33mef2f20e[m Update 10-introduction-to-layered-architectures.md
+[33me8dac06[m updates to chapter 10 and the readme list of chapters
+[33m5302e85[m added draft of the CA chapter and diagrams
+[33mbec3a52[m latest draft of chapter 10
+[33m6b88ae8[m Merge pull request #60 from Cl0n3Tr0op3r/master
+[33m0bf4beb[m fixed missing minus sign error for -=
+[33m310a49e[m Merge pull request #58 from CSC207-UofT/abstraction
+[33m4c28c13[m Defined abstraction and gave some examples
+[33ma927092[m Merge pull request #57 from CSC207-UofT/I51_initializer
+[33m06985cb[m addressed issue 51 about initialization
+[33m1ca25bb[m Merge pull request #56 from CSC207-UofT/I51_initializer
+[33m1b3220a[m Clarified array construction and initialization
+[33ma032b8a[m Merge pull request #55 from CSC207-UofT/naming
+[33maf75853[m switched to Java naming conventions in examples
+[33m9b581b2[m Merge pull request #48 from Zain-Mahmoud/added-recursive-note
+[33mab06766[m Merge pull request #54 from CSC207-UofT/gitignore
+[33m38b2aca[m Created .gitignore and added files according to this article: https://medium.com/@aryanvania03/what-to-gitignore-from-the-idea-folder-7a38227e617c
+[33m759a6e3[m Merge pull request #47 from CSC207-UofT/design
+[33m7623404[m removed extra JCF code example since unused for now
+[33mca71d26[m Added a sentence defining "module"
+[33m6b17953[m minor edits / renaming chapter 9
+[33m48e142d[m updated readme with new chapters and explicit breakdown by module
+[33m90d560d[m adding plantuml source files and images for the SOLID chapter
+[33m610ec91[m fleshed out the SOLID chapter and refactored; removed some parts to be included in later readings about architecture
+[33m3ebb87f[m fleshed out the user story chapter
+[33mdba28a4[m minor fixes in chapters 5,6,7
+[33mcddb94b[m Merge remote-tracking branch 'origin/userstories' into design
+[33mca186e9[m Clarified AbstractList
+[33mf83b401[m Finished JCF discussion wrt SOLID
+[33m96cb084[m Added intro section with history of software design
+[33m72f5785[m Moved SOLID principles to its own section
+[33m3c5bba0[m Drafted user stories and use cases quick intro
+[33m3cd0724[m changed precondition to representation invariant
+[33mb749bae[m added context to explain recursive structure of toString()
+[33m387ec0c[m Drafted intro to design chapter
+[33mae03163[m Merge pull request #45 from rananagash/update_static_instance_info_def
+[33m517009f[m Module 1 prep updates (#46)
+[33mdc135ab[m refine: clarify static vs instance info def
+[33m8a62b93[m Merge pull request #40 from rananagash/add_static_instance_info_def
+[33m90eb9f8[m Merge pull request #42 from SeriousGuy888/patch-1
+[33m702d85b[m Merge pull request #44 from CSC207-UofT/issue_38
+[33mf4c1068[m fixed broken link
+[33m323ef0a[m fixed a couple of inconsequential typos in section 1.7
+[33me3ed1de[m Added static vs instance info definition
+[33mf443221[m Merge pull request #36 from Zain-Mahmoud/add_command_line_def
+[33m63cc910[m Chapter 1 edits (#37)
+[33m5bcde06[m added command line definition
+[33m0011920[m Cleaning up the notes (#35)
+[33mcb08d35[m Added blank lines for Markdown
+[33m31cf942[m Added terminology with a few examples of use
+[33mf2feca8[m Merge pull request #34 from CSC207-UofT/issue_27
+[33md3ba729[m adding types to address issue 27 and fix similar missing type.
+[33m9b53920[m Merge pull request #31 from rachelkd/master
+[33mde488ac[m Merge pull request #32 from azariak/master
+[33mb50ebbb[m Merge pull request #29 from cbolinius/patch-2
+[33m2922d2d[m Merge pull request #28 from cbolinius/patch-1
+[33m7c26091[m Merge pull request #24 from the-interverse/patch-1
+[33mff9d98b[m Fixed typo in 01-introduction-to-java.md
+[33m6bff2ee[m Clarified that interfaces can include a default implementation
+[33mc38f5b1[m Formatting edit in 01-introduction-to-java.md
+[33m9d576c6[m Typo correction in 01-introduction-to-java.md
+[33m7a11718[m Update 02-classes-in-java.md
+[33md3adc8c[m Merge pull request #22 from ArjunSaili1/chap-4.4-missing-space
+[33mdb46324[m Update 04-assorted-topics-in-java.md
+[33m5c382c5[m Merge pull request #23 from jasala10/patch-1
+[33m1aadf4b[m Fix small typo
+[33m1bc9250[m Add space in section 4.2 between type and Integer
+[33mce29177[m Merge pull request #21 from lukecheseldine/patch-1
+[33m95872c9[m Update 02-classes-in-java.md
+[33mf51c7ba[m Merge pull request #19 from BullDF/patch-1
+[33md6ae38e[m Adding links to the end
+[33m7557614[m Revision
+[33m8fdd757[m Update 01-introduction-to-java.md
+[33m54058b4[m Adding a string pool description to the reading
+[33m9aa9389[m Merge pull request #17 from piroozb/patch-1
+[33m51daae3[m Fix small typo
+[33m53d74cb[m Merge pull request #16 from CSC207-UofT/jcal13-patch-1
+[33m7b87d10[m fixed typo from piazza
+[33mfba138a[m Merge pull request #2 from alyssarosenzweig/01-heap
+[33m4d33960[m Adding Chapter 4
+[33mf511525[m Merge pull request #10 from yde773786/patch-1
+[33m6dec66f[m Merge pull request #13 from alexszokolay/patch-1
+[33m492962a[m Merge pull request #12 from Jaywantstocode/patch-1
+[33m6a416b6[m Merge pull request #14 from hk21702/master
+[33m3f0e63a[m typo fix
+[33mf433fe5[m Adding Chapter 3
+[33mfb02cc2[m Update 02-classes-in-java.md
+[33mf2cce99[m Fixed a typo
+[33m91f3b1e[m Add-on o when objects are comparable
+[33m9d33676[m Merge pull request #8 from jenci2114/patch-1
+[33m89ad40d[m Merge branch 'master' into patch-1
+[33m0428090[m Merge pull request #9 from 1izardo/patch-2
+[33mdffaa4d[m Merge branch 'master' into patch-2
+[33mdd6baee[m Merge pull request #7 from simonchenwastaken/fix-typo
+[33m8df0dd6[m Fixed typo on 2.4
+[33m0de0e1a[m Fix boolean value capitalization
+[33m0dbaad3[m Fix typo
+[33me255519[m Remove s
+[33m64fd96e[m Merge pull request #3 from alyssarosenzweig/01-braces
+[33m463db5a[m Merge pull request #6 from mtoohey31/master
+[33mb4a8e08[m Merge branch 'CSC207-UofT:master' into master
+[33mb56ea49[m Fixing last image in 01, adding chapter 02
+[33m6271132[m Fix int increased example
+[33mb76d34f[m Spelling fix
+[33m7371d17[m Merge pull request #5 from 1izardo/patch-1
+[33m2488ca8[m Remove extra backtick
+[33ma137381[m Merge pull request #1 from alyssarosenzweig/01-spell
+[33ma643070[m 01: Soften "vulnerable" to "risky" on dropping braces
+[33mbdf31df[m 01: Clarify C's manual deallocation is for the heap
+[33mad0b9ad[m 01: Spelling fixes
+[33m19316f7[m Adding note about pull requests
+[33mcb63af4[m Fixing Chapter 1's URL in the README
+[33m34d20a1[m Adding table of contents and issues to README
+[33mcee2e64[m Adding chapter 0 and 1 of the course notes.
