@@ -27,19 +27,108 @@ abstract class Item {
   + getCatalogueNumber() : String
 }
 
-' TODO: add boxes for Book and DVD. What differs between them — a whole class,
-'       or just the value of a loan-period field?
+' ---------------------------------------------------------------------------
+' Design decisions (one defensible answer — see the trade-offs noted below)
+'
+' * Book vs DVD differ only in their loan period. They are kept as subclasses
+'   because the specification names them as distinct kinds of item, but neither
+'   overrides any behaviour: each just passes its loan period (21 or 7 days) to
+'   BorrowableItem's constructor. A simpler alternative is a single class with a
+'   loanPeriodDays field (or an ItemType enum) and no subclasses at all.
+' * "Reference-only items cannot be borrowed at all", so borrow() must not exist
+'   on every Item. The Borrowable interface is realized only by items that can
+'   be lent; ReferenceItem extends Item but does not implement Borrowable, so
+'   calling borrow() on it is a compile-time error rather than a runtime one.
+' * Member and Librarian are both people known to the library, so they share
+'   an abstract Person supertype holding a name. The spec does not say whether a
+'   librarian can also borrow items; if so, Librarian could extend Member instead.
+' * A Hold is a small class of its own (who, what, when). Holds are remembered
+'   by the item they are placed on, because that is the object we already have
+'   in hand when the item is returned and the next borrower must be notified.
+' ---------------------------------------------------------------------------
 
-' TODO: reference-only items cannot be borrowed at all. Decide how to say that
-'       in the diagram: a subclass, or an interface (e.g. "Borrowable") that
-'       only some items realize?
+interface Borrowable {
+  + getLoanPeriodDays() : int
+  + isOnLoan() : boolean
+  + borrow(member : Member) : void
+  + returnItem() : void
+  + placeHold(member : Member) : Hold
+}
 
-' TODO: add Member and Librarian. What do they have in common? Add the common
-'       supertype if you think one is warranted.
+abstract class BorrowableItem {
+  - loanPeriodDays : int
+  - borrower : Member
+  - dueDate : LocalDate
+  - holds : List<Hold>
+  + getLoanPeriodDays() : int
+  + isOnLoan() : boolean
+  + borrow(member : Member) : void
+  + returnItem() : void
+  + placeHold(member : Member) : Hold
+}
 
-' TODO: add whatever represents a hold, and connect it to the classes that need
-'       to know about it.
+class Book {
+  + Book(title : String, catalogueNumber : String)
+}
 
-' TODO: add the arrows between all of your types.
+class DVD {
+  + DVD(title : String, catalogueNumber : String)
+}
+
+class ReferenceItem {
+}
+
+abstract class Person {
+  - name : String
+  + getName() : String
+}
+
+class Member {
+  - memberNumber : String
+  - lateFee : double
+  + logIn(memberNumber : String) : boolean
+  + placeHold(item : Borrowable) : Hold
+  + getLateFee() : double
+  + waiveLateFee() : void
+}
+
+class Librarian {
+  + addItem(catalogue : Catalogue, item : Item) : void
+  + waiveLateFee(member : Member) : void
+}
+
+class Hold {
+  - member : Member
+  - item : Borrowable
+  - datePlaced : LocalDate
+  + getMember() : Member
+  + getItem() : Borrowable
+}
+
+class Catalogue {
+  - items : Map<String, Item>
+  + addItem(item : Item) : void
+  + findByCatalogueNumber(catalogueNumber : String) : Item
+}
+
+' Generalization (extends)
+Item <|-- BorrowableItem
+Item <|-- ReferenceItem
+BorrowableItem <|-- Book
+BorrowableItem <|-- DVD
+Person <|-- Member
+Person <|-- Librarian
+
+' Realization (implements)
+Borrowable <|.. BorrowableItem
+
+' Associations
+Catalogue "1" o-- "*" Item : contains
+BorrowableItem "*" --> "0..1" Member : borrower
+BorrowableItem "1" o-- "*" Hold : holds
+Hold "*" --> "1" Member : placed by
+Hold "*" --> "1" Borrowable : on
+Librarian ..> Catalogue : adds items to
+Librarian ..> Member : waives fee of
 
 @enduml
